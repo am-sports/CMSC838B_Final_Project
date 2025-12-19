@@ -1,4 +1,4 @@
-# CMSC673 Machine Learning Capstone Project: Recursive Reasoner
+# CMSC838B Advanced Topics in Programming Languages; Differentiable Programming: Recursive Reasoner
 
 ## Overview
 
@@ -11,15 +11,13 @@ The planner is trained using **Group Relative Policy Optimization (GRPO)** with 
 
 ## Team
 
-- Mazin Karjikar
-- Omkar Pathak
 - Vijaykaarti Sundarapandiyan
 - Aditya Menachery
 
 ## Project Structure
 
 ```
-CMSC673_Project/
+CMSC838B_Final_Project/
 ├── benchmark_tooling/          # Benchmarking and evaluation tools
 │   ├── benchmark.py           # Multi-dataset benchmarking (GSM8K, MATH, AQuA, AIME)
 │   └── gsm8k_compare.py       # GSM8K-specific comparison tool
@@ -60,7 +58,7 @@ CMSC673_Project/
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd CMSC673_Project
+cd CMSC838B_Final_Project
 
 # Create virtual environment
 python -m venv venv
@@ -203,7 +201,7 @@ python training_tooling/grpo_training.py --help
 
 ## License
 
-This project was created for CMSC673 at the University of Maryland.
+This project was created for CMSC838B at the University of Maryland.
 
 ## Acknowledgments
 

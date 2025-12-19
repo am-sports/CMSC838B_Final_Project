@@ -1,4 +1,4 @@
-# CMSC673 Recursive Reasoner - Dependencies
+# CMSC838B Recursive Reasoner - Dependencies
 # Install with: pip install -r requirements.txt
 
 # Core ML/AI
